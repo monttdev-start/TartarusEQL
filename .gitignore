@@ -55,4 +55,7 @@ dkms.conf
 *.dwo
 
 #CMake generated files
-build/
+build*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
