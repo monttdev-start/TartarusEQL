@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/TartarusEQL.dir/link.d CMakeFiles/TartarusEQL.dir/root/main.c.o CMakeFiles/TartarusEQL.dir/root/model/table.c.o -o TartarusEQL

@@ -1,0 +1,3 @@
+/home/jemm/Documents/Proyectos/Software/TartarusEQL/build/CMakeFiles/TartarusEQL.dir
+/home/jemm/Documents/Proyectos/Software/TartarusEQL/build/CMakeFiles/edit_cache.dir
+/home/jemm/Documents/Proyectos/Software/TartarusEQL/build/CMakeFiles/rebuild_cache.dir
